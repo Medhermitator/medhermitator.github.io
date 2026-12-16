@@ -1,0 +1,37 @@
+# Home page "what I do" text. Source: Yuhong's CV and research/teaching statements (Dec 2026).
+headline: "Yuhong Liu, PhD, P.Eng, CSCP"
+tagline: "Supply chain risk · Freight contracts · Financial engineering · Teaching"
+bio:
+  - >-
+    I am an industrial engineer, researcher and educator in Toronto. I completed my PhD in
+    Industrial Engineering at Toronto Metropolitan University (TMU) in 2026, after more than ten years
+    in industry working on business intelligence, enterprise data warehousing and supply chain analytics
+    at IBM, Bell Canada, Information Builders, EY, Loblaw and Hudson's Bay Company.
+  - >-
+    My research looks at how to reduce supply chain risk and build better relationships between business
+    partners in freight transportation. Truckload freight contracts are usually not legally binding, so
+    carriers often reject loads and shippers are pushed into the more expensive spot market. I design and
+    value binding freight contracts using financial engineering (swing options, cross hedging with commodity
+    futures), empirical analysis and cooperative game theory. Two chapters of my dissertation are published in
+    Transportation Research Part E and the International Review of Economics & Finance.
+  - >-
+    I teach operations, supply chain, analytics and data courses as a sessional lecturer at TMU,
+    Ontario Tech University, Centennial College and Fleming College Toronto, and I have held many teaching
+    assistant appointments at TMU. I also review for several transportation and systems journals.
+research_interests:
+  - Binding freight contracts and swing options
+  - Cross hedging of freight rates with commodity futures
+  - Cooperative freight alliances and game theory
+  - Supply chain risk and resilience
+  - Supply chain analytics and business intelligence
+teaching_statement: >-
+  I see teaching as a calling and a shared journey of intellectual growth, not just the transfer of
+  knowledge. I bring energy, care and purpose to every class, and I help students from diverse backgrounds
+  build analytical thinking, problem solving and real-world decision-making skills.
+availability: "Open to tenure-track faculty positions and part-time or full-time contract teaching."
+quote: "A life in which you do not try to extend yourself regularly is not worth living, but it is up to you to pick the goals you believe are worth striving for."
+quote_author: "Socrates"   # as attributed on Yuhong's CV
+links:
+  orcid: https://orcid.org/0009-0005-0374-4288
+  google_scholar: https://scholar.google.ca/citations?user=alVCjc8AAAAJ
+  linkedin: https://www.linkedin.com/in/yuhongl/

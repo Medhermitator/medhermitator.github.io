@@ -1,0 +1,33 @@
+# Licences and certifications, newest first. Source: Yuhong's CV (Dec 2026) and earlier resumes.
+- name: Professional Engineer (P.Eng), Ontario
+  issuer: Professional Engineers Ontario (PEO)
+  date: April 2026
+- name: Certified Supply Chain Professional (CSCP)
+  issuer: ASCM / APICS
+  date: January 2023
+- name: MicroMasters in Supply Chain Management
+  issuer: MITx Online
+  date: May 2021
+- name: Certified Information Systems Auditor (CISA)
+  issuer: ISACA
+  date: February 2019
+- name: Certified WebFOCUS Application Developer Professional
+  issuer: Information Builders
+  date: May 2017
+- name: "MicroStrategy Advanced Reporting, Project Design Essentials, Advanced Project Design"
+  issuer: MicroStrategy
+  date: October 2014
+- name: "SAS Programming I & II, Statistical Analysis I, Introduction to SAS Macro"
+  issuer: SAS Institute
+  date: September 2014
+  guess: true
+  note: "To confirm: issuer inferred from course names"
+- name: Green Belt in Lean Manufacturing and Six Sigma
+  issuer: Institute of Industrial and Systems Engineers (IISE)
+  date: November 2013
+- name: "Accelerated Business Course: Project, Change and Risk Management"
+  issuer: Deloitte
+  date: October 2010
+- name: "Actuarial exams: Probability (P) and Financial Mathematics (FM)"
+  issuer: SOA / CAS / CIA
+  date: March and August 2009

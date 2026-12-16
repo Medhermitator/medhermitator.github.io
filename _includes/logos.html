@@ -1,0 +1,6 @@
+{%- comment -%} University logos, shown in the header of every page. Files live in images/logos/. {%- endcomment -%}
+{% assign static_paths = site.static_files | map: "path" %}
+<div class="logo-strip">
+  <a href="https://www.torontomu.ca/" title="Toronto Metropolitan University">{% if static_paths contains "/images/logos/tmu.png" %}<img src="{{ '/images/logos/tmu.png' | relative_url }}" alt="Toronto Metropolitan University">{% else %}<span class="logo-text tmu">Toronto Metropolitan University</span>{% endif %}</a>
+  <a href="https://www.utoronto.ca/" title="University of Toronto"><img src="{{ '/images/logos/uoft.png' | relative_url }}" alt="University of Toronto"></a>
+</div>

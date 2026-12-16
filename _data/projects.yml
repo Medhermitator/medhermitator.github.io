@@ -1,0 +1,80 @@
+# Projects and theses, newest first. Entries with guess: true need confirming.
+- title: 211Toronto.ca Web Session Analysis and Visualization
+  year: 2016
+  kind: MEng project, Centre for Social Services Engineering
+  summary: 'End-to-end analysis of 24 months of 211Toronto.ca web logs for Findhelp Information Services: data cleaning,
+    sessionisation, bot detection, IP geolocation and user-agent parsing, then statistical tests comparing bot vs.
+    human, weekday vs. weekend and mobile vs. desktop sessions, and sequential association analysis across the site''s
+    18 topics. Supervised by Prof. Mariano P. Consens.'
+  tools:
+  - Apache Spark
+  - Python
+  - Jupyter
+  - Tableau
+  - Minitab
+  link: https://storage.googleapis.com/wzukusers/user-12947767/documents/55c64b6927ce4f16acaccee491db1949/FindHelp_WebSessionAnalysis_MENG_FinalDraft_YuhongLiu.pdf
+  link_text: Report (PDF)
+  link2: https://csse.utoronto.ca/publications
+  link2_text: CSSE publications
+  image: /images/study_IE.png
+- title: Bike-Share Inventory Rebalancing with Service-Level Requirements and Mixed Integer Programming
+  guess: true
+  note: 'To confirm: Year assumed 2014'
+  year: 2014
+  kind: Undergraduate thesis
+  summary: 'A model for Toronto''s bike-share system that sets service-level bounds for each station from an M/M/1/K
+    queue, predicts which stations need rebalancing, and finds the shortest truck route with a travelling-salesman
+    / mixed integer programming formulation. Includes case studies. Supervisor: Dr. Matthew J. Roorda.'
+  tools:
+  - AMPL
+  - Gurobi
+  - Java
+  link: /file/CIV499_ThesisPresentation_YuhongLiu.pdf
+  link_text: Presentation (PDF)
+  image: ''
+- title: Inventory and Pricing Policies for Stochastic, Seasonal Demand
+  guess: true
+  note: 'To confirm: Year assumed 2014'
+  year: 2014
+  kind: Undergraduate thesis
+  summary: 'A review of inventory optimisation models, pricing strategies and dynamic programming algorithms, and
+    how they could be applied to goods with seasonal demand. Supervisor: Dr. Viliam Makis.'
+  tools:
+  - Dynamic programming
+  - Operations research
+  link: ''
+  image: ''
+- title: City of Toronto Speed Limit Map Application
+  guess: true
+  note: 'To confirm: Year and tools assumed'
+  year: 2014
+  kind: Capstone project
+  summary: A web map application that extends the Université de Sherbrooke speed-limit heuristic model to check
+    the accuracy and safety of posted speed limits in Toronto.
+  tools:
+  - Web mapping
+  link: ''
+  image: ''
+- title: BI Team Task Tracker
+  guess: true
+  note: 'To confirm: Year assumed 2015'
+  year: 2015
+  kind: Work tool
+  summary: An Excel VBA form backed by an MS Access database that automates task tracking and status updates for
+    a small agile BI development team.
+  tools:
+  - Excel VBA
+  - MS Access
+  link: ''
+  image: ''
+- title: Automated RFE Reporting at IBM
+  year: 2013
+  kind: Work tool
+  summary: An automated pipeline that pulls requests for enhancement (RFEs) for IBM Rational products and emails
+    status reports to product teams.
+  tools:
+  - Java
+  - Perl
+  - Linux
+  link: ''
+  image: ''

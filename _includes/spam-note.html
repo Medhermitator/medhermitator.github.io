@@ -1,0 +1,33 @@
+{%- comment -%} GUESS: Yuhong asked to "use this as part of the website"; shown as a fold-out note under Contact. Adapted from material marked free to reproduce. {%- endcomment -%}
+<details class="spam-note">
+  <summary>Why is my email address written this way?</summary>
+  <h4>How to fight spam</h4>
+  <ul>
+    <li>never read the message;</li>
+    <li>don't visit their sites;</li>
+    <li>don't buy anything from them; and</li>
+    <li>block the address.</li>
+  </ul>
+  <h4>How email marketing software works</h4>
+  <ul>
+    <li>a spider searches web pages, chat rooms, newsgroups and extracts email addresses from HTML and text files;</li>
+    <li>looks for a pattern like *@*.*;</li>
+    <li>retrieves up to 10,000 email addresses per hour by using a simple dial-up connection and sends unsolicited messages;</li>
+    <li>never reads JavaScript code because of high CPU resources.</li>
+  </ul>
+  <p>If you use the following JavaScript code to display your email, the spider will never see it:</p>
+<pre><code>&lt;script type="text/javascript"&gt;
+  var domain = "example.com";
+  var name = "your.name";
+  document.write('&lt;a href="mailto:' + name + '@' + domain + '"&gt;');
+  document.write(name + '@' + domain + '&lt;/a&gt;');
+&lt;/script&gt;</code></pre>
+  <h4>Instructions</h4>
+  <ul>
+    <li>copy and paste the code into any HTML editor or Notepad;</li>
+    <li>insert the two parts of your email address instead of the variables "domain" and "name";</li>
+    <li>paste the code into your home page;</li>
+    <li>you may put any HTML tags (for instance, <code>&lt;p align="center"&gt;&lt;/p&gt;</code>) around it to align the address.</li>
+  </ul>
+  <p class="small">The material above may be used, copied, and reproduced in any way.</p>
+</details>

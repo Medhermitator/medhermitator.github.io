@@ -1,0 +1,40 @@
+# Degrees, newest first. Source: Yuhong's CV (Dec 2026).
+- degree: Doctor of Philosophy (PhD)
+  field: Industrial Engineering
+  school: Toronto Metropolitan University
+  department: Mechanical, Industrial and Mechatronics Engineering
+  start: Sep 2022
+  end: Oct 2026
+  notes:
+    - "Dissertation: Mitigating freight rejection using binding freight contracts, cross hedging, and freight alliances"
+    - "Supervisor: Dr. Mohamed Wahab Mohamed Ismail"
+    - "Toronto Met Graduate Fellowship (TMGF)"
+
+- degree: Master of Engineering (MEng)
+  field: Industrial Engineering
+  school: University of Toronto
+  department: Mechanical and Industrial Engineering
+  start: Sep 2014
+  end: Nov 2016
+  notes:
+    - "MEng project: 211Toronto.ca Web Session Analysis and Visualization, Centre for Social Services Engineering (CSSE). Supervisor: Dr. Mariano P. Consens"
+    - "MEng Entrance Scholarship"
+
+- degree: Bachelor of Applied Science (BASc)
+  field: Industrial Engineering
+  school: University of Toronto
+  start: 2009
+  end: Jun 2014
+  notes:
+    - "Class of 1T3 + PEY (Professional Experience Year internship at IBM Canada)"
+    - "Dean's Honour List, Fall and Winter 2014"
+    - "Undergraduate theses supervised by Dr. Viliam Makis and Dr. Matthew J. Roorda"
+
+- degree: Honours Bachelor of Science (HBSc)
+  field: Actuarial Science and Statistics
+  school: University of Toronto
+  start: Sep 2007
+  end: 2011
+  guess: true
+  note: "To confirm: the CV gives one combined HBSc & BASc period (Sep 2007 – Jun 2014); split years come from the 2018 resume"
+  notes: []

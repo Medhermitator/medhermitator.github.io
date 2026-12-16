@@ -1,0 +1,28 @@
+---
+title: "Publications"
+permalink: /publications/
+---
+{% assign groups = "journal:Journal articles|chapter:Book chapters|working:Working papers and papers under review" | split: "|" %}
+{% for g in groups %}
+{% assign key = g | split: ":" | first %}{% assign label = g | split: ":" | last %}
+{% assign pubs = site.data.publications | where: "type", key %}
+{% if pubs.size > 0 %}
+<h2>{{ label }}</h2>
+<ol class="pub-list" reversed>
+{% for p in pubs %}
+  <li>
+    {{ p.authors | replace: "Liu, Y.", "<strong>Liu, Y.</strong>" }}{% if p.year %} ({{ p.year }}){% endif %}.
+    <span class="pub-title">{{ p.title }}.</span>
+    {% if p.journal and p.journal != "" %}<em>{{ p.journal }}</em>{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.{% endif %}
+    {% if p.status and p.status != "published" %}<span class="chip">{{ p.status }}</span>{% endif %} {% include confirm.html item=p %}
+    <div class="pub-links">
+      {% if p.doi and p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">DOI: {{ p.doi }}</a>{% endif %}
+      {% if p.url and p.url != "" %}<a href="{{ p.url }}">Article page</a>{% endif %}
+      {% if p.open_access %}<span class="chip">Open access</span>{% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ol>
+{% endif %}
+{% endfor %}
+<p>Full list on <a href="https://scholar.google.ca/citations?user=alVCjc8AAAAJ">Google Scholar</a>.</p>

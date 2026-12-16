@@ -1,0 +1,102 @@
+# Every course taught, by institution (newest appointment first, courses newest first).
+# Source: Yuhong's CV and teaching statement (Dec 2026).
+# current: true = teaching now (shown under "Currently teaching"); all others are past courses.
+# role: Instructor = sessional lecturer for the course; TA = teaching assistant.
+- institution: Toronto Metropolitan University
+  location: Toronto, ON
+  position: Sessional Lecturer; PhD Graduate Assistant
+  start: Sep 2022
+  end: ""
+  courses:
+    - code: IND 604
+      current: true
+      course: Operations Research II
+      role: Instructor
+      terms: [Winter 2027]
+    - code: IND 605
+      current: true
+      course: Experimental Design and Quality Assurance
+      role: Instructor
+      terms: [Summer 2026, Fall 2026]
+    - code: IND 833
+      course: Financial Engineering
+      role: TA
+      terms: [Winter 2023, Winter 2024, Winter 2025, Winter 2026]
+    - code: IND 300
+      course: Introduction to Management
+      role: TA
+      terms: [Winter 2026]
+    - code: GMS 724
+      course: Management of International Enterprise
+      role: TA
+      terms: [Winter 2026]
+    - code: IND 710
+      course: Production and Inventory Systems
+      role: TA
+      terms: [Fall 2023, Fall 2024, Fall 2025]
+    - code: DS 8007
+      course: Advanced Data Visualization
+      role: TA
+      terms: [Fall 2025]
+    - code: IND 604
+      course: Operations Research II
+      role: TA
+      terms: [Winter 2023]
+    - code: IND 708
+      course: Information Systems
+      role: TA
+      terms: [Winter 2023]
+
+- institution: Ontario Tech University
+  location: Oshawa, ON
+  position: Sessional Lecturer
+  start: Jan 2023
+  end: ""
+  courses:
+    - code: BUSI 3504U
+      current: true
+      course: Databases, Data Warehouses and Business Intelligence
+      role: Instructor
+      terms: [Fall 2025, Fall 2026, Winter 2027]
+
+- institution: Fleming College Toronto
+  location: Toronto, ON
+  position: Sessional Lecturer
+  start: Jan 2023
+  end: ""
+  courses:
+    - code: MATH 046
+      course: Business Statistics and Quantitative Methods
+      role: Instructor
+      terms: [Winter 2024, Fall 2024, Winter 2025, Summer 2025]
+    - code: COMP 494
+      course: Computer Applications for Internal Business and Trade
+      role: Instructor
+      terms: [Winter 2024, Summer 2024, Fall 2024]
+    - code: MGMT 295
+      course: Global Materials Management
+      role: Instructor
+      terms: [Summer 2024]
+    - code: MGMT 296
+      course: Procurement
+      role: Instructor
+      terms: [Summer 2024]
+    - code: BUSN 188
+      course: Introduction to Business and Success Strategies
+      role: Instructor
+      terms: [Winter 2024]
+    - code: MATH 011
+      course: Math Fundamentals for Business Studies
+      role: Instructor
+      terms: [Winter 2024]
+
+- institution: Centennial College
+  location: Scarborough, ON
+  position: Sessional Lecturer
+  start: Jan 2023
+  end: ""
+  courses:
+    - code: BA 712
+      course: Operations Supply Chain Analytics
+      role: Instructor
+      terms: [Winter 2023, Winter 2024, Winter 2025]

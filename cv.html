@@ -1,0 +1,97 @@
+---
+title: "CV"
+permalink: /cv/
+---
+{% assign static_paths = site.static_files | map: "path" %}
+
+<h2>Education</h2>
+{% for e in site.data.education %}
+<div class="cv-item">
+  <span class="cv-dates">{{ e.start }} &ndash; {% if e.end and e.end != "" %}{{ e.end }}{% else %}Present{% endif %}</span>
+  <h3>{{ e.degree }}{% if e.field %}, {{ e.field }}{% endif %} {% include confirm.html item=e %}</h3>
+  <div class="cv-meta">{{ e.school }}{% if e.department and e.department != "" %} &middot; {{ e.department }}{% endif %}</div>
+  {% if e.notes and e.notes.size > 0 %}<ul>{% for n in e.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+</div>
+{% endfor %}
+
+{% if site.data.teaching %}
+<h2>Teaching</h2>
+{% for t in site.data.teaching %}
+<div class="cv-item">
+  <span class="cv-dates">{{ t.start }} &ndash; {% if t.end and t.end != "" %}{{ t.end }}{% else %}Present{% endif %}</span>
+  <h3>{{ t.position }}, {{ t.institution }} {% include confirm.html item=t %}</h3>
+  <div>{% for c in t.courses %}<span class="chip">{{ c.code }}{% if c.role == "TA" %} (TA){% endif %}</span>{% endfor %}</div>
+</div>
+{% endfor %}
+<p><a href="{{ '/teaching/' | relative_url }}">Full course list &rarr;</a></p>
+{% endif %}
+
+<h2>Industry experience</h2>
+<div>
+{% for x in site.data.experience %}
+<div class="exp-row">
+  {% if x.logo and static_paths contains x.logo %}<img class="exp-logo" src="{{ x.logo | relative_url }}" alt="{{ x.org }}">
+  {% else %}{% assign first = x.org | split: " " | first %}{% assign firstup = first | upcase %}
+  {% capture ini %}{% if x.initials %}{{ x.initials }}{% elsif x.org contains "(" %}{{ x.org | split: "(" | last | split: ")" | first }}{% elsif first == firstup and first.size > 1 %}{{ first }}{% else %}{% assign words = x.org | remove: "&" | split: " " %}{% for w in words limit: 3 %}{{ w | slice: 0 }}{% endfor %}{% endif %}{% endcapture %}
+  <span class="exp-logo exp-initials">{{ ini | strip }}</span>{% endif %}
+  <div class="exp-main">
+    <h3>{{ x.title }} {% include confirm.html item=x %}</h3>
+    <div class="cv-meta">{{ x.org }}{% if x.location and x.location != "" %} &middot; {{ x.location }}{% endif %}</div>
+  </div>
+  <span class="exp-dates">{{ x.start }} &ndash; {% if x.end and x.end != "" %}{{ x.end }}{% else %}Present{% endif %}</span>
+</div>
+{% endfor %}
+</div>
+
+{% if site.data.awards %}
+<h2>Awards and grants</h2>
+{% for a in site.data.awards %}
+<div class="cv-item">
+  <span class="cv-dates">{{ a.year }}</span>
+  <h3>{{ a.name }}{% if a.amount and a.amount != "" %} &middot; {{ a.amount }}{% endif %} {% include confirm.html item=a %}</h3>
+  {% if a.description %}<div class="cv-meta">{{ a.description }}</div>{% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
+{% if site.data.presentations %}
+<h2>Presentations</h2>
+{% for p in site.data.presentations %}
+<div class="cv-item">
+  <span class="cv-dates">{{ p.date }}</span>
+  <h3>{{ p.title }} {% include confirm.html item=p %}</h3>
+  <div class="cv-meta">{% if p.authors %}{{ p.authors | replace: "Liu, Y.", "<strong>Liu, Y.</strong>" }} &middot; {% endif %}{{ p.event }}{% if p.location and p.location != "" %}, {{ p.location }}{% endif %}</div>
+</div>
+{% endfor %}
+{% endif %}
+
+{% if site.data.service %}
+<h2>Service</h2>
+{% for v in site.data.service %}
+<div class="cv-item">
+  <h3>{{ v.role }} {% include confirm.html item=v %}</h3>
+  <div class="cv-meta">{{ v.org }}{% if v.description %} &middot; {{ v.description }}{% endif %}</div>
+</div>
+{% endfor %}
+{% endif %}
+
+<h2>Certifications</h2>
+{% for c in site.data.certifications %}
+<div class="cv-item">
+  <span class="cv-dates">{{ c.date }}</span>
+  <h3>{{ c.name }} {% include confirm.html item=c %}</h3>
+  {% if c.issuer and c.issuer != "" %}<div class="cv-meta">{{ c.issuer }}</div>{% endif %}
+</div>
+{% endfor %}
+
+{% if site.data.skills %}
+<h2>Skills</h2>
+{% for s in site.data.skills %}
+<div class="cv-item"><h3>{{ s.category }}</h3><div>{% for i in s.items %}<span class="chip">{{ i }}</span>{% endfor %}</div></div>
+{% endfor %}
+{% endif %}
+
+{% if site.data.languages %}
+<h2>Languages</h2>
+<p>{% for l in site.data.languages %}<span class="chip">{{ l.name }} ({{ l.level }})</span>{% endfor %}</p>
+{% endif %}

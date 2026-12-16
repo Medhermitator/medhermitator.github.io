@@ -1,0 +1,79 @@
+# Site settings. GitHub Pages builds this automatically on every push.
+# Plain one-column layout (no external theme): _layouts/ and assets/site.css.
+locale: en-CA
+title: Yuhong Liu
+description: >-
+  Yuhong Liu, PhD, P.Eng, CSCP: industrial engineer, researcher and educator in Toronto.
+  Research, publications, teaching, CV and blog.
+url: https://medhermitator.github.io
+baseurl: ""
+repository: medhermitator/medhermitator.github.io
+
+# Email is shown only as "name [at] domain" text: no @ and no mailto link.
+# No phone or address anywhere on the site, by request.
+email:
+  name: yuhong.liu
+  domain: torontomu.ca
+
+credentials: "PhD, P.Eng, CSCP"
+# Links shown under the name on every page.
+links:
+  - label: Google Scholar
+    url: https://scholar.google.ca/citations?user=alVCjc8AAAAJ
+  - label: ORCID
+    url: https://orcid.org/0009-0005-0374-4288
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/yuhongl/
+
+# Top menu
+nav:
+  - title: Home
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Teaching
+    url: /teaching/
+  - title: Projects
+    url: /projects/
+  - title: CV
+    url: /cv/
+  - title: Blog
+    url: /blog/
+
+# Analytics: off. To turn on Google Analytics 4, paste your measurement ID
+# (looks like G-XXXXXXXXXX) here.
+google_analytics: ""
+
+# Blog
+permalink: /blog/:year/:month/:day/:title/
+excerpt_separator: "<!--more-->"
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+feed:
+  path: blog/feed.xml
+date_format: "%B %-d, %Y"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values:
+      layout: post
+  - scope: { path: "" , type: pages }
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - BLOGGING.md
+  - UPLOAD.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - _templates
+  - .pages.yml

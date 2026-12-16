@@ -1,0 +1,39 @@
+---
+title: "Teaching"
+permalink: /teaching/
+---
+{% if site.data.about.teaching_statement %}<p class="lead">{{ site.data.about.teaching_statement }}</p>{% endif %}
+
+{% capture now %}
+{% for t in site.data.teaching %}{% assign courses = t.courses | where: "current", true %}{% for c in courses %}
+<div class="cv-item">
+  <span class="cv-dates">{{ c.terms | last }}</span>
+  <h3><span class="code">{{ c.code }}</span> {{ c.course }} {% include confirm.html item=c %}</h3>
+  <div class="cv-meta">{% if c.role == "TA" %}Teaching assistant{% else %}Instructor{% endif %} &middot; {{ t.institution }}</div>
+</div>
+{% endfor %}{% endfor %}
+{% endcapture %}
+{% if now contains "cv-item" %}
+<h2>Currently teaching <small>(Fall 2026 &ndash; Winter 2027)</small></h2>
+{{ now }}
+{% endif %}
+
+<h2>Courses taught</h2>
+{% assign roles = "Instructor|TA" | split: "|" %}
+{% for role in roles %}
+{% capture block %}
+{% for t in site.data.teaching %}{% assign courses = t.courses | where: "role", role %}{% if courses.size > 0 %}
+<div class="cv-item">
+  <span class="cv-dates">{{ t.start }} &ndash; {% if t.end and t.end != "" %}{{ t.end }}{% else %}Present{% endif %}</span>
+  <h4>{{ t.institution }}{% if t.location and t.location != "" %}, {{ t.location }}{% endif %} {% include confirm.html item=t %}</h4>
+  {% for c in courses %}
+  <div class="course"><span class="code">{{ c.code }}</span>{{ c.course }} {% include confirm.html item=c %}<br>{% for term in c.terms %}<span class="chip">{{ term }}</span>{% endfor %}</div>
+  {% endfor %}
+</div>
+{% endif %}{% endfor %}
+{% endcapture %}
+{% if block contains "cv-item" %}
+<h3>{% if role == "TA" %}As teaching assistant{% else %}As instructor{% endif %}</h3>
+{{ block }}
+{% endif %}
+{% endfor %}

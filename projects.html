@@ -1,0 +1,14 @@
+---
+title: "Projects"
+permalink: /projects/
+---
+{% for p in site.data.projects %}
+<div class="cv-item">
+  <span class="cv-dates">{{ p.year }}</span>
+  <h3>{{ p.title }} {% include confirm.html item=p %}</h3>
+  <div class="cv-meta">{{ p.kind }}</div>
+  {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+  <div>{% for t in p.tools %}<span class="chip">{{ t }}</span>{% endfor %}</div>
+  {% if p.link and p.link != "" %}<p><a href="{% if p.link contains '://' %}{{ p.link }}{% else %}{{ p.link | relative_url }}{% endif %}">{{ p.link_text | default: "More" }} &rarr;</a>{% if p.link2 and p.link2 != "" %} &middot; <a href="{{ p.link2 }}">{{ p.link2_text | default: "More" }} &rarr;</a>{% endif %}</p>{% endif %}
+</div>
+{% endfor %}

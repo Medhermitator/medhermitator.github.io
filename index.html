@@ -1,0 +1,53 @@
+---
+title: "Home"
+permalink: /
+---
+{% assign about = site.data.about %}
+<div class="intro">
+  <img class="photo" src="{{ '/images/avatar.jpg' | relative_url }}" alt="Yuhong Liu">
+  <div>
+    {% if about.tagline %}<p class="lead"><em>{{ about.tagline }}</em></p>{% endif %}
+    {% for para in about.bio limit: 1 %}<p>{{ para }}</p>{% endfor %}
+  </div>
+</div>
+{% for para in about.bio offset: 1 %}<p>{{ para }}</p>
+{% endfor %}
+{% if about.availability %}<p><strong>{{ about.availability }}</strong></p>{% endif %}
+
+{% if about.research_interests %}
+<h2 id="research">Research interests</h2>
+<ul class="interests">{% for r in about.research_interests %}<li>{{ r }}</li>{% endfor %}</ul>
+{% endif %}
+
+{% capture now %}{% for t in site.data.teaching %}{% assign courses = t.courses | where: "current", true %}{% for c in courses %}<li><strong>{{ c.code }}</strong> {{ c.course }}, {{ t.institution }}</li>{% endfor %}{% endfor %}{% endcapture %}
+{% if now contains "<li>" %}
+<h2 id="teaching">Currently teaching (Fall 2026 &ndash; Winter 2027)</h2>
+<ul>{{ now }}</ul>
+<p><a href="{{ '/teaching/' | relative_url }}">Every course I have taught &rarr;</a></p>
+{% endif %}
+
+{% assign recent = site.data.publications | where: "type", "journal" %}
+{% if recent.size > 0 %}
+<h2 id="publications">Recent publications</h2>
+<ul>{% for p in recent limit: 3 %}<li>{{ p.authors | replace: "Liu, Y.", "<strong>Liu, Y.</strong>" }} ({{ p.year }}). {{ p.title }}. <em>{{ p.journal }}</em>.</li>{% endfor %}</ul>
+<p><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
+{% endif %}
+
+{% if site.posts.size > 0 %}
+<h2 id="blog">Latest from the blog</h2>
+<ul class="post-list">
+{% for post in site.posts limit: 3 %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="post-meta">&middot; {{ post.date | date: site.date_format }}</span></li>
+{% endfor %}
+</ul>
+<p><a href="{{ '/blog/' | relative_url }}">All posts &rarr;</a></p>
+{% endif %}
+
+{% if about.quote %}
+<blockquote>&ldquo;{{ about.quote }}&rdquo;{% if about.quote_author %}<br>&mdash; {{ about.quote_author }}{% endif %}</blockquote>
+{% endif %}
+
+<h2 id="contact">Contact</h2>
+<p>Email: {% include email.html %}<br>
+{% for l in site.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+{% include spam-note.html %}

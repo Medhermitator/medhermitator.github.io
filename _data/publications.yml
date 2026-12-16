@@ -1,0 +1,92 @@
+# Publications, grouped by type, newest first.
+# type: journal | chapter | working     status: published | in press | under review | working paper
+- type: journal
+  status: published
+  title: "Composite cross hedging for truckload spot freight rates using commodity futures"
+  authors: "Liu, Y., & Wahab, M. I. M."
+  journal: International Review of Economics & Finance
+  volume: 110
+  pages: "105537"
+  year: 2026
+  doi: 10.1016/j.iref.2026.105537
+  url: https://www.sciencedirect.com/science/article/pii/S1059056026006507
+  guess: true
+  note: "To confirm: DOI built from the Elsevier article number; page found online but not opened"
+
+- type: journal
+  status: published
+  title: "Multi-period binding freight contract using swing options"
+  authors: "Liu, Y., & Wahab, M. I. M."
+  journal: "Transportation Research Part E: Logistics and Transportation Review"
+  volume: 204
+  pages: "104419"
+  year: 2025
+  doi: 10.1016/j.tre.2025.104419
+  url: ""
+  guess: true
+  note: "To confirm: DOI built from the Elsevier article number"
+
+- type: journal
+  status: published
+  title: "Integrated solution for timely delivery of customer change requests: A case study of using DevOps approach"
+  authors: "Liu, Y., Li, C., & Liu, W."
+  journal: "International Journal of u- and e-Service, Science and Technology"
+  volume: 7
+  issue: 2
+  pages: 41-50
+  year: 2014
+  doi: 10.14257/ijunesst.2014.7.2.04
+  url: ""
+
+- type: journal
+  status: published
+  title: "Express company's vehicle routing optimization by multiple-dynamic saving algorithm"
+  authors: "Liu, J., Liu, W., & Liu, Y."
+  journal: Journal of Industrial Engineering and Management (JIEM)
+  volume: 7
+  issue: 2
+  pages: 390-400
+  year: 2014
+  doi: 10.3926/jiem.966
+  url: https://jiem.org/index.php/jiem/article/view/966
+  open_access: true
+
+- type: chapter
+  status: in press
+  title: "Exploring a growing green innovation ecosystem in British Columbia"
+  authors: "de Lange, D., Liu, Y., & Wahab, M. I. M."
+  journal: "Renewable Energy and Sustainable Development: Innovation and Transformation (World Sustainability Series)"
+  year: 2026
+  doi: ""
+  url: ""
+  guess: true
+  note: "To confirm: CV says accepted, in press; statements say under review"
+
+- type: working
+  status: under review
+  title: "Design and evaluation of multi-period binding freight contracts under different market conditions"
+  authors: "Liu, Y., Wahab, M. I. M., & Bookbinder, J. H."
+  journal: "Research in Transportation Business & Management (submitted)"
+  year: 2026
+  doi: ""
+  url: ""
+
+- type: working
+  status: working paper
+  title: "When should carriers form freight alliances? A two-stage analysis on benefits of cooperative freight alliances"
+  authors: "Liu, Y., Wahab, M. I. M., & Saldanha, J. P."
+  journal: ""
+  year: 2026
+  doi: ""
+  url: ""
+
+- type: working
+  status: working paper
+  title: "Composite cross-hedging strategies for freight rates using reinforcement learning and DQN"
+  authors: "Liu, Y., & Wahab, M. I. M."
+  journal: ""
+  year: 2026
+  doi: ""
+  url: ""
+  guess: true
+  note: "To confirm: listed as a research project on the CV; co-authors and status assumed"

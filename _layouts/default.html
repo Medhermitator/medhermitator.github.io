@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if site.google_analytics and site.google_analytics != "" and jekyll.environment == "production" %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.google_analytics }}');</script>
+  {% endif %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="masthead">
+        <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}{% if site.credentials %}<span class="cred">, {{ site.credentials }}</span>{% endif %}</a>
+        {% include logos.html %}
+      </div>
+      <nav class="site-nav">
+        {% for item in site.nav %}
+          {% assign active = false %}
+          {% if item.url == '/' %}{% if page.url == '/' or page.url == '/index.html' %}{% assign active = true %}{% endif %}
+          {% elsif page.url contains item.url %}{% assign active = true %}{% endif %}
+          <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {% if page.title and page.url != '/' %}<h1 class="page-title">{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      {% for l in site.links %}<a href="{{ l.url }}">{{ l.label }}</a> &middot; {% endfor %}<a href="{{ '/blog/feed.xml' | relative_url }}">RSS</a>
+      <div>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</div>
+    </div>
+  </footer>
+</body>
+</html>

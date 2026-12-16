@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="post-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: site.date_format }}</time>
+    {% if page.tags and page.tags.size > 0 %} &middot; {% for t in page.tags %}<span class="chip">{{ t }}</span>{% endfor %}{% endif %}
+  </p>
+  {{ content }}
+  <nav class="post-nav">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% endif %}
+    <a href="{{ '/blog/' | relative_url }}">All posts</a>
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+  </nav>
+</article>

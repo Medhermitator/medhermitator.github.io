@@ -1,0 +1,15 @@
+# Source: "Domain Knowledge" on Yuhong's CV (Dec 2026).
+- category: Supply chain operations
+  items: [Supply chain logistics, S&OP planning, Operations research, Inventory management, DC automation, Fulfillment automation, AGV / AMR / ASRS, Process improvement, Digital supply chain]
+- category: Supply chain risk
+  items: [Supply chain resilience, Risk analytics, Disruption, Financial hedging, Inventory risk, Logistics risk, Warehouse risk, Procurement, Supply chain visibility]
+- category: Third-party and supplier risk
+  items: [Third-party risk management (TPRM), Third-party due diligence (TPDD), Supplier risk management, Risk assessment, mitigation and monitoring, Operational and technology risk]
+- category: Programming
+  items: [Python, SQL, SAS, WebFOCUS, Java, LaTeX, MATLAB, R]
+- category: Analytics platforms and data
+  items: [Tableau, Power BI, MicroStrategy, SAS EG, Teradata, Snowflake, Apache Airflow, Apache Spark, Oracle, MySQL, SQL Server]
+- category: Enterprise systems and cloud
+  items: [Google Cloud Platform, Azure, Microsoft Power Platform, SAP, WMS, TMS, CPFR, SCM control tower, project44, UiPath, Spire ERP]
+- category: Learning management systems
+  items: [D2L Brightspace, Canvas, Blackboard]

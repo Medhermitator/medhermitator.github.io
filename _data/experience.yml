@@ -1,0 +1,51 @@
+# Industry experience, newest first, shown plainly (no bullet points, per Yuhong).
+# logo: put a PNG at this path; the page shows a text badge until the file exists.
+# Academic appointments are in teaching.yml.
+- title: Director, Supply Chain BI & Analytics
+  org: Hudson's Bay Company
+  team: ''
+  location: Toronto, ON
+  start: Jun 2022
+  end: Dec 2022
+  guess: true
+  note: 'To confirm: location assumed'
+  logo: /images/logos/hbc.png
+- title: Senior Manager, Supply Chain New Technology
+  org: Loblaw Companies Limited
+  team: ''
+  location: Toronto, ON
+  start: Sep 2019
+  end: Jun 2022
+  guess: true
+  note: 'To confirm: location assumed'
+  logo: /images/logos/loblaw.png
+- title: Lead Senior Consultant, Third Party Due Diligence & Analytics
+  org: Ernst & Young (EY) China
+  team: Forensic & Integrity Services
+  location: China
+  start: Jun 2018
+  end: Sep 2019
+  logo: /images/logos/ey.png
+- title: Consultant, Business Intelligence
+  org: Information Builders
+  team: Professional Services Division
+  location: Toronto, ON
+  start: Dec 2016
+  end: Jun 2018
+  logo: /images/logos/information-builders.png
+- title: Specialist / Developer, Business Intelligence & Analytics
+  org: Bell Canada
+  team: Bell Mobility Customer Operations; Small Business Sales
+  location: Toronto, ON
+  start: Jun 2014
+  end: Dec 2016
+  logo: /images/logos/bell.png
+- title: Intern, Release Operations and Project Management (PEY)
+  org: IBM Canada
+  team: Rational AM-EADC Core PMO
+  location: Markham, ON
+  start: Jun 2012
+  end: Apr 2014
+  guess: true
+  note: 'To confirm: location assumed'
+  logo: /images/logos/ibm.png

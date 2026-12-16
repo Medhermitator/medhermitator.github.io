@@ -1,0 +1,7 @@
+{%- comment -%}
+Email shown as plain text with [at] in place of @, by Yuhong's request.
+No mailto link and no "@" anywhere in the page, so scrapers can't harvest it.
+{%- endcomment -%}
+{%- if site.email.name and site.email.domain -%}
+<span class="email-text">{{ site.email.name }} [at] {{ site.email.domain }}</span>
+{%- endif -%}
